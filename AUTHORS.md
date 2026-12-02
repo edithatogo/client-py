@@ -12,6 +12,7 @@ The following wonderful people contributed directly or indirectly to this projec
 - Alexandru Stanciu <https://github.com/ducu>
 - Andrew Bjonnes <https://github.com/abjonnes>
 - Armaghan Behlum <https://github.com/armaghan-behlum>
+- edithatogo <https://github.com/edithatogo>
 - Erik Wiffin <https://github.com/erikwiffin>
 - Faith Oyedemi <https://github.com/lere01>
 - Josh Mandel <https://github.com/jmandel>
